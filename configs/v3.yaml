@@ -1,0 +1,9 @@
+{
+  "version": "v3",
+  "available": true,
+  "algorithm": "small_pupil_multichannel_with_wide_fallback",
+  "localization": "v3",
+  "source": "archive/legacy_scripts/main_v3.py",
+  "description": "V3 当前稳定版本：灰度/Lab 双通道小瞳孔候选、48 方向边界支持度、反光惩罚，证据不足时保留宽范围兜底裁剪。",
+  "params": {"roi_scale": 1.45, "min_radius_ratio": 0.035, "max_radius_ratio": 0.18, "score_threshold": 0.70, "glare_cap": 0.20, "wide_side_ratio": 0.90, "max_side": 1200, "min_score": 0.60}
+}

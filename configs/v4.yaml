@@ -1,0 +1,9 @@
+{
+  "version": "v4",
+  "available": false,
+  "algorithm": "unknown",
+  "localization": "unavailable",
+  "source": "",
+  "description": "项目目录中未发现 main_v4.py 或任何 V4 源码；禁止把 V3 结果改写为 V4 结果。若找到 V4 源码，请放入 archive/legacy_scripts/ 并补充本配置后再启用。",
+  "params": {}
+}

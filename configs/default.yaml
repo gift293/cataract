@@ -1,0 +1,36 @@
+{
+  "project": {"name": "cataract_ai", "stable_version": "v3", "description": "基于深度学习与 Grad-CAM 的年龄相关性白内障影像智能分级研究"},
+  "paths": {
+    "data_root": "data",
+    "raw": "data/raw",
+    "labels": "data/labels",
+    "annotations": "data/annotations",
+    "splits": "data/splits",
+    "models": "models",
+    "pretrained": "models/pretrained",
+    "classifier": "models/classifier",
+    "detector": "models/detector",
+    "outputs_root": "outputs",
+    "experiments": "experiments",
+    "logs": "logs",
+    "archive": "archive"
+  },
+  "processing": {
+    "stable_version": "v3",
+    "roi_size": 500,
+    "max_side": 1600,
+    "min_score": 0.60,
+    "cam_mode": "auto",
+    "device": "auto",
+    "page_size": 12,
+    "image_extensions": [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"]
+  },
+  "index": {"master": "outputs/manifests/master_index.csv", "ledger": "outputs/manifests/migration_ledger.json"},
+  "safety": {
+    "no_network": true,
+    "no_gui": true,
+    "no_label_inference": true,
+    "no_random_labels": true,
+    "preserve_history": true
+  }
+}

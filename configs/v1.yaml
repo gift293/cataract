@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "available": true,
+  "algorithm": "hough_ellipse_center_prior",
+  "localization": "v1",
+  "source": "archive/legacy_scripts/main.py",
+  "description": "V1 基础版本：CLAHE + Hough 圆 + 椭圆轮廓 + 中心先验候选框，无自动质控。",
+  "params": {"roi_scale": 1.18, "min_dim_ratio": 0.12, "max_dim_ratio": 0.43, "fallback_cap": 0.30, "max_side": 1600}
+}

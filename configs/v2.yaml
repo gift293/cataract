@@ -1,0 +1,9 @@
+{
+  "version": "v2",
+  "available": true,
+  "algorithm": "hough_ellipse_center_prior_with_qc",
+  "localization": "v2",
+  "source": "archive/legacy_scripts/main_v2.py",
+  "description": "V2 在 V1 候选定位基础上增加启发式质控、本地权重查找与批量总览；候选定位算法与 V1 相同。",
+  "params": {"roi_scale": 1.18, "min_dim_ratio": 0.12, "max_dim_ratio": 0.43, "fallback_cap": 0.30, "max_side": 1200, "min_score": 0.60}
+}
